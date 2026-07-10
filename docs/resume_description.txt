@@ -1,0 +1,1 @@
+Designed a normalized MySQL e-commerce database demonstrating advanced SQL, analytics, views, procedures, triggers and indexing.

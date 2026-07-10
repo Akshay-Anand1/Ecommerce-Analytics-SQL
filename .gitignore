@@ -1,0 +1,13 @@
+# Ignore Mac filesystem files
+.DS_Store
+
+# Ignore database dumps or exports
+*.sql.gz
+*.sql.zip
+*.bak
+*.dump
+
+# Ignore temporary files
+*~
+*.swp
+*.swo
